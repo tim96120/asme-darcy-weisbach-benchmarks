@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this hydraulic benchmark dataset or verification script, please cite it using the metadata below."
+title: "ASME Pipe Sizing & Darcy-Weisbach Hydraulic Benchmark Suite"
+type: dataset
+authors:
+  - name: "AxuA.com Industrial Engineering Editorial Team"
+    website: "[https://www.axua.com/about](https://www.axua.com/about)"
+version: "2.4.0"
+date-released: "2026-12-27"
+license: MIT
+url: "[https://www.axua.com/methodology](https://www.axua.com/methodology)"
+repository-code: "[https://github.com/tim96120/asme-darcy-weisbach-benchmarks](https://github.com/tim96120/asme-darcy-weisbach-benchmarks)"
+keywords:
+  - "fluid-dynamics"
+  - "darcy-weisbach"
+  - "swamee-jain"
+  - "asme-b36-10m"
+  - "asme-b36-19m"
+  - "pipe-sizing"
+  - "centrifugal-pump-bhp"
